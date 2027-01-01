@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 2 |
+| Easy | 3 |
 | Medium | 7 |
 | Hard | 0 |
-| **Total** | **9** |
+| **Total** | **10** |
 
 ## Solutions
 
@@ -24,3 +24,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 7 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
 | 8 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
 | 9 | [Number Of Provinces](https://www.geeksforgeeks.org/problems/number-of-provinces/1) | Medium | [Solution](Medium/number-of-provinces.java) |
+| 10 | [Bfs Traversal Of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) | Easy | [Solution](Easy/bfs-traversal-of-graph.java) |
