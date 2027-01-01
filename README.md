@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 0 |
-| Medium | 4 |
+| Medium | 5 |
 | Hard | 0 |
-| **Total** | **4** |
+| **Total** | **5** |
 
 ## Solutions
 
@@ -19,3 +19,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 2 | [Distance Of Nearest Cell Having 1 1587115620](https://www.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1) | Medium | [Solution](Medium/distance-of-nearest-cell-having-1-1587115620.java) |
 | 3 | [Shortest Path In A Binary Maze 1655453161](https://www.geeksforgeeks.org/problems/shortest-path-in-a-binary-maze-1655453161/1) | Medium | [Solution](Medium/shortest-path-in-a-binary-maze-1655453161.java) |
 | 4 | [Rotten Oranges2536](https://www.geeksforgeeks.org/problems/rotten-oranges2536/1) | Medium | [Solution](Medium/rotten-oranges2536.java) |
+| 5 | [Find The Number Of Islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1) | Medium | [Solution](Medium/find-the-number-of-islands.java) |
