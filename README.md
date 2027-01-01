@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 2 |
-| Medium | 6 |
+| Medium | 7 |
 | Hard | 0 |
-| **Total** | **8** |
+| **Total** | **9** |
 
 ## Solutions
 
@@ -23,3 +23,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 6 | [Flood Fill Algorithm1856](https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1) | Medium | [Solution](Medium/flood-fill-algorithm1856.java) |
 | 7 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
 | 8 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
+| 9 | [Number Of Provinces](https://www.geeksforgeeks.org/problems/number-of-provinces/1) | Medium | [Solution](Medium/number-of-provinces.java) |
