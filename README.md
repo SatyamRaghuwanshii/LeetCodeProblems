@@ -7,9 +7,9 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | Difficulty | Count |
 |------------|-------|
 | Easy | 0 |
-| Medium | 5 |
+| Medium | 6 |
 | Hard | 0 |
-| **Total** | **5** |
+| **Total** | **6** |
 
 ## Solutions
 
@@ -20,3 +20,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 3 | [Shortest Path In A Binary Maze 1655453161](https://www.geeksforgeeks.org/problems/shortest-path-in-a-binary-maze-1655453161/1) | Medium | [Solution](Medium/shortest-path-in-a-binary-maze-1655453161.java) |
 | 4 | [Rotten Oranges2536](https://www.geeksforgeeks.org/problems/rotten-oranges2536/1) | Medium | [Solution](Medium/rotten-oranges2536.java) |
 | 5 | [Find The Number Of Islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1) | Medium | [Solution](Medium/find-the-number-of-islands.java) |
+| 6 | [Flood Fill Algorithm1856](https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1) | Medium | [Solution](Medium/flood-fill-algorithm1856.java) |
