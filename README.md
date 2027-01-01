@@ -6,10 +6,10 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 
 | Difficulty | Count |
 |------------|-------|
-| Easy | 1 |
+| Easy | 2 |
 | Medium | 6 |
 | Hard | 0 |
-| **Total** | **7** |
+| **Total** | **8** |
 
 ## Solutions
 
@@ -22,3 +22,4 @@ My GeeksforGeeks solutions - automatically synced with GFG Sync
 | 5 | [Find The Number Of Islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1) | Medium | [Solution](Medium/find-the-number-of-islands.java) |
 | 6 | [Flood Fill Algorithm1856](https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/1) | Medium | [Solution](Medium/flood-fill-algorithm1856.java) |
 | 7 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
+| 8 | [Depth First Traversal For A Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) | Easy | [Solution](Easy/depth-first-traversal-for-a-graph.java) |
